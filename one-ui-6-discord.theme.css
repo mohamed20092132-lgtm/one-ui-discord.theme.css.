@@ -6,9 +6,33 @@
  * @source https://github.com/mohamed20092132-lgtm/one-ui-6-discord
  */
 
+@font-face {
+    font-family: 'Anton';
+    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/Anton-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/BebasNeue-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Instrument Sans';
+    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/InstrumentSans-VariableFont_wdth,wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
-    --font-primary: 'One UI Sans', 'Inter', system-ui, -apple-system, sans-serif;
-    --font-display: 'One UI Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    --font-primary: 'Instrument Sans', 'One UI Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'Bebas Neue', 'Anton', 'Instrument Sans', 'One UI Sans', system-ui, sans-serif;
     --font-code: 'JetBrains Mono', ui-monospace, monospace;
 
     --oui6-canvas: #010101;
@@ -25,7 +49,6 @@
     --oui6-text: #fafafa;
     --oui6-text-muted: #8d919a;
 
-    /* Discord semantic overrides */
     --background-primary: var(--oui6-card);
     --background-secondary: var(--oui6-card);
     --background-secondary-alt: var(--oui6-elevated);
@@ -33,82 +56,4 @@
     --background-floating: var(--oui6-sheet);
     --background-accent: var(--oui6-blue);
     --background-modifier-hover: rgba(255, 255, 255, 0.05);
-    --background-modifier-active: var(--oui6-blue-soft);
-    --background-modifier-selected: var(--oui6-blue-soft);
-
-    --header-primary: var(--oui6-text);
-    --header-secondary: var(--oui6-text-muted);
-    --text-normal: var(--oui6-text);
-    --text-muted: var(--oui6-text-muted);
-    --interactive-normal: #c4c7ce;
-    --interactive-hover: var(--oui6-text);
-    --interactive-active: var(--oui6-text);
-    --brand-experiment: var(--oui6-blue);
-    --brand-experiment-560: #1956cc;
-}
-
-/* OLED canvas behind main layout */
-body,
-[class*="appMount_"],
-[class*="bg_"] {
-    background: var(--oui6-canvas) !important;
-    font-family: var(--font-primary);
-}
-
-/* One UI 6 grouped cards (solid panels, no blur) */
-[class*="sidebar_"],
-[class*="chat_"],
-[class*="membersWrap_"],
-[class*="panels_"],
-[class*="guilds_"] [class*="scroller_"] {
-    background-color: var(--oui6-card) !important;
-    border: 1px solid var(--oui6-border-subtle) !important;
-    border-radius: 20px !important;
-    backdrop-filter: none !important;
-}
-
-/* Rounded message composer with Galaxy blue focus */
-[class*="channelTextArea_"] {
-    background-color: var(--oui6-elevated) !important;
-    border: 1px solid var(--oui6-border) !important;
-    border-radius: 22px !important;
-    transition: border-color 0.16s ease, box-shadow 0.16s ease;
-}
-
-[class*="channelTextArea_"]:focus-within {
-    border-color: var(--oui6-blue) !important;
-    box-shadow: 0 0 0 2px var(--oui6-blue-hover);
-}
-
-/* Selected channel pill */
-[class*="modeSelected_"] [class*="link_"] {
-    background-color: var(--oui6-blue-soft) !important;
-    color: var(--oui6-text) !important;
-    border-radius: 12px !important;
-}
-
-/* Solid One UI 6 popouts, menus, and modals */
-[class*="menu_"],
-[class*="popout_"],
-[class*="modal_"],
-[class*="tooltip_"] {
-    background-color: var(--oui6-sheet) !important;
-    border: 1px solid var(--oui6-border) !important;
-    border-radius: 18px !important;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55) !important;
-    backdrop-filter: none !important;
-}
-
-/* Pill mention badges */
-span[class*="mention"] {
-    background-color: var(--oui6-blue-soft) !important;
-    color: #93c5fd !important;
-    border-radius: 9999px;
-    padding: 0 7px;
-    transition: background-color 0.16s ease, color 0.16s ease;
-}
-
-span[class*="mention"]:hover {
-    background-color: var(--oui6-blue-hover) !important;
-    color: #ffffff !important;
-}
+    --background-modifier-active: var(--oui6-blue

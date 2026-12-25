@@ -8,7 +8,7 @@
 
 @font-face {
     font-family: 'Anton';
-    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/Anton-Regular.ttf') format('truetype');
+    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/anton/Anton-Regular.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
     font-family: 'Bebas Neue';
-    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/BebasNeue-Regular.ttf') format('truetype');
+    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/bebas-neue/BebasNeue-Regular.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
     font-family: 'Instrument Sans';
-    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/InstrumentSans-VariableFont_wdth,wght.ttf') format('truetype');
+    src: url('https://raw.githubusercontent.com/mohamed20092132-lgtm/one-ui-6-discord/main/fonts/instrument-sans/InstrumentSans-VariableFont_wdth,wght.ttf') format('truetype');
     font-weight: 100 900;
     font-style: normal;
     font-display: swap;
@@ -56,4 +56,76 @@
     --background-floating: var(--oui6-sheet);
     --background-accent: var(--oui6-blue);
     --background-modifier-hover: rgba(255, 255, 255, 0.05);
-    --background-modifier-active: var(--oui6-blue
+    --background-modifier-active: var(--oui6-blue-soft);
+    --background-modifier-selected: var(--oui6-blue-soft);
+
+    --header-primary: var(--oui6-text);
+    --header-secondary: var(--oui6-text-muted);
+    --text-normal: var(--oui6-text);
+    --text-muted: var(--oui6-text-muted);
+    --interactive-normal: #c4c7ce;
+    --interactive-hover: var(--oui6-text);
+    --interactive-active: var(--oui6-text);
+    --brand-experiment: var(--oui6-blue);
+    --brand-experiment-560: #1956cc;
+}
+
+body,
+[class*="appMount_"],
+[class*="bg_"] {
+    background: var(--oui6-canvas) !important;
+    font-family: var(--font-primary);
+}
+
+[class*="sidebar_"],
+[class*="chat_"],
+[class*="membersWrap_"],
+[class*="panels_"],
+[class*="guilds_"] [class*="scroller_"] {
+    background-color: var(--oui6-card) !important;
+    border: 1px solid var(--oui6-border-subtle) !important;
+    border-radius: 20px !important;
+    backdrop-filter: none !important;
+}
+
+[class*="channelTextArea_"] {
+    background-color: var(--oui6-elevated) !important;
+    border: 1px solid var(--oui6-border) !important;
+    border-radius: 22px !important;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+[class*="channelTextArea_"]:focus-within {
+    border-color: var(--oui6-blue) !important;
+    box-shadow: 0 0 0 2px var(--oui6-blue-hover);
+}
+
+[class*="modeSelected_"] [class*="link_"] {
+    background-color: var(--oui6-blue-soft) !important;
+    color: var(--oui6-text) !important;
+    border-radius: 12px !important;
+}
+
+[class*="menu_"],
+[class*="popout_"],
+[class*="modal_"],
+[class*="tooltip_"] {
+    background-color: var(--oui6-sheet) !important;
+    border: 1px solid var(--oui6-border) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55) !important;
+    backdrop-filter: none !important;
+}
+
+span[class*="mention"] {
+    background-color: var(--oui6-blue-soft) !important;
+    color: #93c5fd !important;
+    border-radius: 9999px;
+    padding: 0 7px;
+    transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+span[class*="mention"]:hover {
+    background-color: var(--oui6-blue-hover) !important;
+    color: #ffffff !important;
+}

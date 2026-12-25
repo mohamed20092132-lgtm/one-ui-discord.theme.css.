@@ -1,0 +1,114 @@
+/**
+ * @name One UI 6 Discord
+ * @description Standalone Samsung One UI 6-inspired OLED dark theme for Discord.
+ * @author mohamed20092132-lgtm
+ * @version 1.0.0
+ * @source https://github.com/mohamed20092132-lgtm/one-ui-6-discord
+ */
+
+:root {
+    --font-primary: 'One UI Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'One UI Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    --font-code: 'JetBrains Mono', ui-monospace, monospace;
+
+    --oui6-canvas: #010101;
+    --oui6-card: #17171a;
+    --oui6-elevated: #202024;
+    --oui6-sheet: #222227;
+    --oui6-active: #2a2b30;
+
+    --oui6-border: rgba(255, 255, 255, 0.09);
+    --oui6-border-subtle: rgba(255, 255, 255, 0.06);
+    --oui6-blue: #1e6cff;
+    --oui6-blue-soft: rgba(30, 108, 255, 0.18);
+    --oui6-blue-hover: rgba(30, 108, 255, 0.3);
+    --oui6-text: #fafafa;
+    --oui6-text-muted: #8d919a;
+
+    /* Discord semantic overrides */
+    --background-primary: var(--oui6-card);
+    --background-secondary: var(--oui6-card);
+    --background-secondary-alt: var(--oui6-elevated);
+    --background-tertiary: var(--oui6-canvas);
+    --background-floating: var(--oui6-sheet);
+    --background-accent: var(--oui6-blue);
+    --background-modifier-hover: rgba(255, 255, 255, 0.05);
+    --background-modifier-active: var(--oui6-blue-soft);
+    --background-modifier-selected: var(--oui6-blue-soft);
+
+    --header-primary: var(--oui6-text);
+    --header-secondary: var(--oui6-text-muted);
+    --text-normal: var(--oui6-text);
+    --text-muted: var(--oui6-text-muted);
+    --interactive-normal: #c4c7ce;
+    --interactive-hover: var(--oui6-text);
+    --interactive-active: var(--oui6-text);
+    --brand-experiment: var(--oui6-blue);
+    --brand-experiment-560: #1956cc;
+}
+
+/* OLED canvas behind main layout */
+body,
+[class*="appMount_"],
+[class*="bg_"] {
+    background: var(--oui6-canvas) !important;
+    font-family: var(--font-primary);
+}
+
+/* One UI 6 grouped cards (solid panels, no blur) */
+[class*="sidebar_"],
+[class*="chat_"],
+[class*="membersWrap_"],
+[class*="panels_"],
+[class*="guilds_"] [class*="scroller_"] {
+    background-color: var(--oui6-card) !important;
+    border: 1px solid var(--oui6-border-subtle) !important;
+    border-radius: 20px !important;
+    backdrop-filter: none !important;
+}
+
+/* Rounded message composer with Galaxy blue focus */
+[class*="channelTextArea_"] {
+    background-color: var(--oui6-elevated) !important;
+    border: 1px solid var(--oui6-border) !important;
+    border-radius: 22px !important;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+[class*="channelTextArea_"]:focus-within {
+    border-color: var(--oui6-blue) !important;
+    box-shadow: 0 0 0 2px var(--oui6-blue-hover);
+}
+
+/* Selected channel pill */
+[class*="modeSelected_"] [class*="link_"] {
+    background-color: var(--oui6-blue-soft) !important;
+    color: var(--oui6-text) !important;
+    border-radius: 12px !important;
+}
+
+/* Solid One UI 6 popouts, menus, and modals */
+[class*="menu_"],
+[class*="popout_"],
+[class*="modal_"],
+[class*="tooltip_"] {
+    background-color: var(--oui6-sheet) !important;
+    border: 1px solid var(--oui6-border) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55) !important;
+    backdrop-filter: none !important;
+}
+
+/* Pill mention badges */
+span[class*="mention"] {
+    background-color: var(--oui6-blue-soft) !important;
+    color: #93c5fd !important;
+    border-radius: 9999px;
+    padding: 0 7px;
+    transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+span[class*="mention"]:hover {
+    background-color: var(--oui6-blue-hover) !important;
+    color: #ffffff !important;
+}
